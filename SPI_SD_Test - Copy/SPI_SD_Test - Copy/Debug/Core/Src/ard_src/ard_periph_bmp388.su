@@ -1,0 +1,10 @@
+../Core/Src/ard_src/ard_periph_bmp388.c:19:6:ard_util_delay_ms	16	static
+../Core/Src/ard_src/ard_periph_bmp388.c:35:14:ard_bus_i2c_mem_read	48	static
+../Core/Src/ard_src/ard_periph_bmp388.c:49:14:ard_bus_i2c_mem_write	48	static
+../Core/Src/ard_src/ard_periph_bmp388.c:63:14:bmp388_reset_soft	32	static
+../Core/Src/ard_src/ard_periph_bmp388.c:92:14:ard_periph_bmp388_init_hw	48	static
+../Core/Src/ard_src/ard_periph_bmp388.c:111:14:ard_periph_bmp388_init_default	24	static
+../Core/Src/ard_src/ard_periph_bmp388.c:127:7:ard_periph_bmp388_read_pressure_pa	56	static
+../Core/Src/ard_src/ard_periph_bmp388.c:140:7:ard_periph_bmp388_read_temperature_c	56	static
+../Core/Src/ard_src/ard_periph_bmp388.c:153:7:ard_periph_bmp388_calc_altitude_m	32	static
+../Core/Src/ard_src/ard_periph_bmp388.c:158:6:ard_periph_bmp388_testfun	112	static

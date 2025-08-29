@@ -1,0 +1,11 @@
+../Core/Inc/ard_inc/ard_periph_lsm6dso.h:11:9:ard_periph_lsm6dso_intf_init	1
+../Core/Inc/ard_inc/ard_periph_lsm6dso.h:12:9:ard_periph_lsm6dso_intf_deinit	1
+../Core/Inc/ard_inc/ard_periph_lsm6dso.h:13:9:ard_periph_lsm6dso_intf_get_tick	1
+../Core/Inc/ard_inc/ard_periph_lsm6dso.h:14:6:ard_periph_lsm6dso_intf_delay	1
+../Core/Inc/ard_inc/ard_periph_lsm6dso.h:17:9:ard_periph_lsm6dso_intf_read_reg	1
+../Core/Inc/ard_inc/ard_periph_lsm6dso.h:21:9:ard_periph_lsm6dso_intf_write_reg	1
+../Core/Inc/ard_inc/ard_periph_lsm6dso.h:30:14:ard_periph_lsm6dso_init_default	2
+../Core/Inc/ard_inc/ard_periph_lsm6dso.h:62:12:ard_periph_lsm6dso_read_accel	1
+../Core/Inc/ard_inc/ard_periph_lsm6dso.h:72:6:ard_periph_lsm6dso_testfun	1
+../Core/Inc/ard_inc/ard_main.h:36:13:blink_led1	2
+../Core/Inc/ard_inc/ard_main.h:51:6:ard_main	12
